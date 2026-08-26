@@ -1,5 +1,8 @@
-
-\# Electronic Voting Machine with Fraud Detection
+<p align="center">
+  <img src="banner electronic voting machin e.png" alt="Electronic Voting Machine with Fraud Detection" width="100%">
+</p>
+\# 
+Electronic Voting Machine with Fraud Detection
 
 
 
